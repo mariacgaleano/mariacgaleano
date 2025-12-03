@@ -1,0 +1,35 @@
+      <style type="text/css" media="screen">
+        .gr_grid_container {
+          /* customize grid container div here. eg: width: 500px; */
+        }
+
+        .gr_grid_book_container {
+          /* customize book cover container div here */
+          float: left;
+          width: 39px;
+          height: 60px;
+          padding: 0px 0px;
+          overflow: hidden;
+        }
+      </style>
+      <div id="gr_grid_widget_1764794981">
+        <!-- Show static html as a placeholder in case js is not enabled - javascript include will override this if things work -->
+            <h2>
+      <a style="text-decoration: none;" rel="nofollow" href="https://www.goodreads.com/review/list/108180775-maria-clara?shelf=read&utm_medium=api&utm_source=grid_widget">Lidos do Ano</a>
+    </h2>
+  <div class="gr_grid_container">
+    <div class="gr_grid_book_container"><a title="Tomorrow, and Tomorrow, and Tomorrow" rel="nofollow" href="https://www.goodreads.com/book/show/58784475-tomorrow-and-tomorrow-and-tomorrow"><img alt="Tomorrow, and Tomorrow, and Tomorrow" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1636978687l/58784475._SY75_.jpg" /></a></div>
+    <div class="gr_grid_book_container"><a title="Para sempre seu (Parte do seu mundo, #2)" rel="nofollow" href="https://www.goodreads.com/book/show/199400682-para-sempre-seu"><img alt="Para sempre seu" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1697044825l/199400682._SX50_.jpg" /></a></div>
+    <div class="gr_grid_book_container"><a title="A Empregada Está de Olho (A Empregada, #3)" rel="nofollow" href="https://www.goodreads.com/book/show/216297071-a-empregada-est-de-olho"><img alt="A Empregada Está de Olho" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1720555796l/216297071._SX50_.jpg" /></a></div>
+    <div class="gr_grid_book_container"><a title="Um verão radiante" rel="nofollow" href="https://www.goodreads.com/book/show/221495904-um-ver-o-radiante"><img alt="Um verão radiante" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1746728703l/221495904._SY75_.jpg" /></a></div>
+    <div class="gr_grid_book_container"><a title="Santo de casa" rel="nofollow" href="https://www.goodreads.com/book/show/223506216-santo-de-casa"><img alt="Santo de casa" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1736637955l/223506216._SY75_.jpg" /></a></div>
+    <div class="gr_grid_book_container"><a title="Quarta Asa (The Empyrean, #1)" rel="nofollow" href="https://www.goodreads.com/book/show/199332249-quarta-asa"><img alt="Quarta Asa" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1696867091l/199332249._SY75_.jpg" /></a></div>
+    <div class="gr_grid_book_container"><a title="Noites Brancas" rel="nofollow" href="https://www.goodreads.com/book/show/13500004-noites-brancas"><img alt="Noites Brancas" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1330193441l/13500004._SY75_.jpg" /></a></div>
+    <div class="gr_grid_book_container"><a title="Onyx Storm (The Empyrean, #3)" rel="nofollow" href="https://www.goodreads.com/book/show/209439446-onyx-storm"><img alt="Onyx Storm" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1720446357l/209439446._SX50_.jpg" /></a></div>
+    <div class="gr_grid_book_container"><a title="A filha italiana (As Filhas Perdidas #1)" rel="nofollow" href="https://www.goodreads.com/book/show/187824943-a-filha-italiana"><img alt="A filha italiana" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1692747756l/187824943._SX50_.jpg" /></a></div>
+    <div class="gr_grid_book_container"><a title="Oração para Desaparecer" rel="nofollow" href="https://www.goodreads.com/book/show/197801832-ora-o-para-desaparecer"><img alt="Oração para Desaparecer" border="0" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1695144778l/197801832._SY75_.jpg" /></a></div>
+  <noscript><br/>Share <a rel="nofollow" href="/">book reviews</a> and ratings with Maria, and even join a <a rel="nofollow" href="/group">book club</a> on Goodreads.</noscript>
+  </div>
+
+      </div>
+      <script src="https://www.goodreads.com/review/grid_widget/108180775.Lidos%20do%20Ano?cover_size=small&hide_link=true&hide_title=&num_books=10&order=d&shelf=read&sort=date_read&widget_id=1764794981" type="text/javascript" charset="utf-8"></script>
